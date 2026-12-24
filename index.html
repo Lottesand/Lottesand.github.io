@@ -1694,13 +1694,14 @@ const PROJECTS = [
     ]
   },
   {
-    id: 'cube', cat: ['system', 'proto'], type: 'mp4', len: '플레이 영상 · 화면 26장', badge: 'OpenGL', real: true, cover: 'media/cube/cover.webp',
+    id: 'cube', cat: ['system', 'proto'], type: 'youtube', youtube: 'F5OfCT6THpI', len: '플레이 12:39 · 화면 26장', badge: 'OpenGL', real: true, cover: 'media/cube/cover.webp', poster: 'media/cube/yposter.webp',
     title: 'CUBE (가제) | 큐브를 돌리면 방과 중력이 함께 도는 로그라이크 FPS — 엔진 · 방 26개 · 보스전',
     tool: 'C++ · OpenGL · GLSL · Claude Code', meta2: '2인 팀 · 컴퓨터 그래픽스 기말 · 2026.10–12',
     date: '2026.10–12', period: '2인 팀 · 완성',
     tags: ['C++', 'OpenGL', 'GLSL', 'FPS', '로그라이크', '메커니즘설계', '루빅스큐브', '중력', '웹스윙', '보스전', 'ClaudeCode', '완성'],
     media: [
-      { label: '플레이 영상 · 층 회전', type: 'mp4', src: 'media/cube/rotate.mp4', poster: 'media/cube/rposter.webp', len: '0:12', caption: '완성 빌드를 직접 실행해 녹화한 화면입니다(소리 없음). 큐브 화면(Tab)에서 지금 있는 칸의 층을 끌어 돌리고, 돌아오면 방 전체가 90° 돌아 벽이 새 바닥이 됩니다. 앞부분과 뒷부분은 같은 방에서 돌린 두 번의 회전을 이어 붙인 것입니다.' },
+      { label: '플레이 영상', type: 'youtube', youtube: 'F5OfCT6THpI', len: '12:39', poster: 'media/cube/yposter.webp', caption: '자막과 함께 보는 플레이 영상입니다. 테마가 다른 방, 변신 능력, 허브 보스전이 나옵니다.' },
+      { label: '층 회전', type: 'mp4', src: 'media/cube/rotate.mp4', poster: 'media/cube/rposter.webp', len: '0:12', caption: '완성 빌드를 직접 실행해 녹화한 화면입니다(소리 없음). 큐브 화면(Tab)에서 지금 있는 칸의 층을 끌어 돌리고, 돌아오면 방 전체가 90° 돌아 벽이 새 바닥이 됩니다. 앞부분과 뒷부분은 같은 방에서 돌린 두 번의 회전을 이어 붙인 것입니다.' },
       { label: '실행 화면', type: 'slides', dir: 'cube/shots', count: 26, len: '26장', fullThumbs: true, caption: '최종 Release 빌드의 자동 테스트 모드(--shot · --tour · --bossshot)가 찍은 실제 실행 화면입니다. 타이틀 → 허브 → 큐브 화면 → 방 전투 → 방 테마 → 변신 능력 → 자동 조립 → 보스전 → 엔딩 순서입니다.' },
       { label: '제안서', type: 'pdf', dir: 'cube/proposal', count: 4, len: '4쪽', aspect: [1240, 1754], fullThumbs: true }
     ],
@@ -1737,13 +1738,13 @@ const PROJECTS = [
         { t: '웹스윙 · 변신', items: [['우클릭', '꾹 누르면 줄을 걸고 진자 운동 · 포털 · 열차에 걸면 끌려감'], ['Space', '줄을 건 채 누르면 끊고 대쉬'], ['C', '짧게 = 첫 능력 · 꾹 = 8칸 능력 휠'], ['Z', '변신 해제'], ['R', '소모품 · 쓰러지면 같은 방에서 부활']] },
         { t: '큐브 화면 (Tab)', items: [['바깥 드래그', '큐브 전체 회전'], ['칸 위 드래그', '그 층 회전, 놓으면 90°로 맞춤'], ['Tab', '돌린 회전을 세계에 적용하고 복귀']] }
       ] },
-      { h: '한 번의 회전이 일어나는 순서', kind: 'flow', media: 0, items: [
+      { h: '한 번의 회전이 일어나는 순서', kind: 'flow', media: 1, items: [
         ['큐브 화면 (Tab)', '칸을 끌면 끈 방향과 가장 잘 맞는 축의 층이 돌고, 놓으면 가장 가까운 90°로 맞춤'],
         ['세계에 적용', '지금 있는 칸의 방향이 바뀌었으면 방 · 충돌 상자 · 플레이어 · 적 · 총알 · 중력을 같은 행렬로 회전'],
         ['새 바닥에 착지', '방이 도는 모습을 보여 준 뒤 플레이어가 새 바닥에 내려선다'],
         ['길이 바뀜', '포털 너머의 방은 이동하는 순간의 큐브 배치로 정해지고, 클리어 기록은 방을 따라 움직인다']
       ] },
-      { h: '실행 화면', kind: 'gallery', media: 1, rows: [
+      { h: '실행 화면', kind: 'gallery', media: 2, rows: [
         [{ src: 'media/cube/shots/02.webp', w: 960, h: 540, cap: '열차 허브 · 유리 격자 기차역' }, { src: 'media/cube/shots/03.webp', w: 960, h: 540, cap: '달리는 열차에 줄을 걸어 이웃 방으로' }, { src: 'media/cube/shots/05.webp', w: 960, h: 540, cap: '큐브 화면 · 잡힌 층에 노란 외곽선' }],
         [{ src: 'media/cube/shots/06.webp', w: 960, h: 540, cap: '웨이브 전투' }, { src: 'media/cube/shots/07.webp', w: 960, h: 540, cap: '방 클리어 → 포털 열림' }, { src: 'media/cube/shots/09.webp', w: 960, h: 540, cap: '방마다 다른 테마 · 전용 셰이더' }],
         [{ src: 'media/cube/shots/12.webp', w: 960, h: 540, cap: '호그와트 방' }, { src: 'media/cube/shots/13.webp', w: 960, h: 540, cap: '킹스 로우 방 · 거리를 감싼 육각 장벽' }, { src: 'media/cube/shots/14.webp', w: 960, h: 540, cap: '스타크 타워 방 · PBR · SSR · TAA' }],
